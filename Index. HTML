@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sincerely Bracelets</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #fffaf5;
+      color: #333;
+    }
+
+    header {
+      background: #f5c542;
+      color: white;
+      text-align: center;
+      padding: 50px 20px;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 42px;
+    }
+
+    header p {
+      font-size: 18px;
+      margin-top: 10px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+    }
+
+    h2 {
+      color: #c78b00;
+      margin-bottom: 15px;
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      margin-bottom: 20px;
+    }
+
+    ul {
+      padding-left: 20px;
+    }
+
+    .products {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .product {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 3px 10px rgba(0,0,0,0.08);
+      text-align: center;
+    }
+
+    .price {
+      font-size: 22px;
+      color: #f5a623;
+      font-weight: bold;
+      margin-top: 10px;
+    }
+
+    footer {
+      background: #f5c542;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Sincerely Bracelets ✨🌸</h1>
+    <p>Handmade bracelets with rewards, discounts, and star points</p>
+  </header>
+
+  <section>
+    <div class="card">
+      <h2>Star Points ✨</h2>
+      <p>
+        Sincerely Bracelets offers a loyalty rewards system similar to clubcard
+        points. Customers earn <strong>star points</strong> when buying bracelets.
+      </p>
+      <p>
+        When customers collect <strong>1000 star points</strong>, they can receive
+        a <strong>free loomband bracelet</strong>.
+      </p>
+    </div>
+
+    <h2>Rewards</h2>
+    <div class="products">
+      <div class="product">
+        <h3>Loomband Bracelet</h3>
+        <p>50 star points</p>
+      </div>
+
+      <div class="product">
+        <h3>Clay Bead Bracelet</h3>
+        <p>100 star points</p>
+      </div>
+
+      <div class="product">
+        <h3>Beads Bracelet</h3>
+        <p>250 star points</p>
+      </div>
+
+      <div class="product">
+        <h3>VIP Bracelet</h3>
+        <p>350 star points</p>
+      </div>
+    </div>
+
+    <h2>Prices</h2>
+    <div class="products">
+      <div class="product">
+        <h3>Loomband Bracelet</h3>
+        <div class="price">£2.50</div>
+      </div>
+
+      <div class="product">
+        <h3>Beads / Clay Bracelet</h3>
+        <div class="price">£2.50</div>
+      </div>
+
+      <div class="product">
+        <h3>VIP Bracelet</h3>
+        <div class="price">£3.50</div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    © 2026 Sincerely Bracelets
+  </footer>
+
+</body>
+</html>
